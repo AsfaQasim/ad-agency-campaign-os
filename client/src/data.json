@@ -1,0 +1,27 @@
+{
+  "kpis": [
+    { "label": "Total Spend", "value": "$1.24M", "change": 12.5, "prefix": "" },
+    { "label": "Impressions", "value": "48.2M", "change": 8.3, "prefix": "" },
+    { "label": "Conversions", "value": "12,847", "change": -2.1, "prefix": "" },
+    { "label": "Avg. ROAS", "value": "4.2x", "change": 15.7, "prefix": "" }
+  ],
+  "chartData": [
+    { "month": "Sep", "spend": 85000, "revenue": 340000, "conversions": 1420 },
+    { "month": "Oct", "spend": 92000, "revenue": 410000, "conversions": 1680 },
+    { "month": "Nov", "spend": 110000, "revenue": 495000, "conversions": 2100 },
+    { "month": "Dec", "spend": 145000, "revenue": 580000, "conversions": 2540 },
+    { "month": "Jan", "spend": 125000, "revenue": 520000, "conversions": 2210 },
+    { "month": "Feb", "spend": 138000, "revenue": 610000, "conversions": 2680 },
+    { "month": "Mar", "spend": 150000, "revenue": 690000, "conversions": 3020 }
+  ],
+  "campaigns": [
+    { "id": 1, "name": "Nike Summer Sprint", "client": "Nike", "platform": "Meta", "status": "active", "budget": 250000, "spend": 187400, "roas": 4.8, "startDate": "2025-06-01" },
+    { "id": 2, "name": "Apple Vision Launch", "client": "Apple", "platform": "Google Ads", "status": "active", "budget": 500000, "spend": 412000, "roas": 5.2, "startDate": "2025-05-15" },
+    { "id": 3, "name": "Spotify Wrapped '25", "client": "Spotify", "platform": "TikTok", "status": "completed", "budget": 180000, "spend": 180000, "roas": 3.9, "startDate": "2025-11-01" },
+    { "id": 4, "name": "Tesla Cybertruck Reveal", "client": "Tesla", "platform": "YouTube", "status": "paused", "budget": 320000, "spend": 145000, "roas": 6.1, "startDate": "2025-09-10" },
+    { "id": 5, "name": "Airbnb Holiday Homes", "client": "Airbnb", "platform": "Meta", "status": "active", "budget": 200000, "spend": 163000, "roas": 3.4, "startDate": "2025-11-20" },
+    { "id": 6, "name": "Samsung Galaxy AI", "client": "Samsung", "platform": "Programmatic", "status": "draft", "budget": 275000, "spend": 0, "roas": 0, "startDate": "2026-01-15" },
+    { "id": 7, "name": "Coca-Cola Zero Refresh", "client": "Coca-Cola", "platform": "LinkedIn", "status": "active", "budget": 150000, "spend": 98000, "roas": 4.1, "startDate": "2025-10-01" },
+    { "id": 8, "name": "Adidas x Pharrell Drop", "client": "Adidas", "platform": "TikTok", "status": "completed", "budget": 220000, "spend": 220000, "roas": 5.7, "startDate": "2025-08-01" }
+  ]
+}
